@@ -1,75 +1,135 @@
-# Pawsy Pet Shop | Retail Business Intelligence
+# 📊 Pawsy Pet Shop — Phân tích hiệu quả kinh doanh và mùa vụ
 
-![Tableau](https://img.shields.io/badge/Tableau-Business%20Intelligence-1675B8) ![Project](https://img.shields.io/badge/Project-Academic%20Team-2563EB)
+![Tableau](https://img.shields.io/badge/Tableau-Business_Intelligence-2563EB) ![Python](https://img.shields.io/badge/Python-Data_Analysis-2563EB)
 
-**Data Science & Business Analytics · DUE · December 2025**  
-**Team:** 3 members | **My responsibility:** Data preparation and long-term & short-term seasonal analysis
+**Học phần:** Trực quan hóa dữ liệu | 12/2025 | Nhóm 3 thành viên
 
-## 01 — Business context
-Pawsy is the pet retail business studied in our Data Visualization course. The project investigates declining sales and profitability, product portfolio imbalance, customer retention and seasonal demand. Our objective was to turn transaction records into interactive decision-support dashboards for management, marketing, merchandising and operations.
+**Vai trò cá nhân:** Tham gia chuẩn bị dữ liệu đầu vào; phụ trách phân tích và trực quan hóa mùa vụ dài hạn, ngắn hạn.
 
-## 02 — Dataset and analytical workflow
-| Data scope | Details |
+## Mục lục
+- [1. Bối cảnh dự án](#1-bối-cảnh-dự-án)
+- [2. Mục tiêu kinh doanh](#2-mục-tiêu-kinh-doanh)
+- [3. Dữ liệu và KPI](#3-dữ-liệu-và-kpi)
+- [4. Quy trình phân tích](#4-quy-trình-phân-tích)
+- [5. Dashboard và insights](#5-dashboard-và-insights)
+- [6. Đề xuất chiến lược](#6-đề-xuất-chiến-lược)
+- [7. Đóng góp và bài học](#7-đóng-góp-và-bài-học)
+
+## 1. Bối cảnh dự án
+Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghiên cứu trong dự án học thuật. Nhóm xây dựng hệ thống BI nhằm tìm hiểu sự suy giảm doanh thu và lợi nhuận, cơ cấu sản phẩm, khả năng giữ chân khách hàng và biến động nhu cầu theo thời gian.
+
+## 2. Mục tiêu kinh doanh
+- Doanh thu và lợi nhuận biến động như thế nào giữa các năm?
+- Nhóm hàng nào tạo doanh số lớn nhưng biên lợi nhuận thấp?
+- Khách hàng nào đóng góp nhiều giá trị và cần ưu tiên giữ chân?
+- Tháng, ngày và giờ nào cần tăng tồn kho, nhân sự và hoạt động marketing?
+
+## 3. Dữ liệu và KPI
+| Phạm vi | Giá trị theo báo cáo |
 |---|---:|
-| Period | Jan 2022 – Dec 2024 |
-| Orders (reported) | 1,691,168 |
-| Customers | 129,104 |
-| Product categories | 10 |
-| SKUs | 58 |
+| Thời gian | 01/2022–12/2024 |
+| Đơn hàng | 1.691.168 |
+| Khách hàng | 129.104 |
+| Nhóm hàng | 10 |
+| SKU | 58 |
 
-**Workflow:** Business questions → prepare input data → define KPIs and dimensions → compare trends and segments → develop Tableau dashboards → interpret findings → recommend actions.
-
-KPIs include revenue, profit, profit margin, order count, average order value (AOV), year-over-year and month-over-month comparisons, product sales velocity and customer lifetime value (CLV). Analysis is organized by time, product category, SKU and customer segment.
-
-## 03 — Full team project: dashboard suite
-| Analysis area | Business questions | Analytical approach |
-|---|---|---|
-| Executive overview | How healthy is the business? | Revenue/profit trends, top customers, segment and category contributions, orders versus customers |
-| Product performance | Which products generate volume versus profit? | Category contribution, selling probability, growth, golden selling periods, SKU rankings, price segments and sales velocity |
-| Customer insights | Which customers drive value and where is retention risk? | Segment performance, RFM, CLV, customer lifecycle and churn-risk exploration |
-| Long-term seasonality (my work) | Which months and seasons drive demand? | Monthly trends, seasonal revenue by customer segment, category-by-month analysis and year comparisons |
-| Short-term seasonality (my work) | Which days and hours should operations prioritize? | Weekday/hour heatmap, four-shift comparison, 24-hour trends, product mix and customer segments by shift |
-
-## 04 — Team findings and proposed business actions
-| Finding from the report | Recommendation |
+| Trường dữ liệu | Ý nghĩa |
 |---|---|
-| Revenue and profit fell approximately 30% YoY | Investigate demand, customer retention and product mix; monitor YoY performance |
-| Essential food and litter account for 68% of revenue but around 31% of profit | Bundle essentials with higher-margin accessories; track attach rate and margin |
-| Non-food products contribute approximately 20% of revenue and 40% of profit | Test higher-margin assortments and reduce slow-moving SKUs |
-| A3 and B3 are key customer segments; A3 contributes VND 87B revenue | Prioritize retention and targeted offers for these segments |
-| Many customers purchase only once per month | Test replenishment reminders, bundles and win-back campaigns |
-| December and January account for nearly 40% of annual sales in the report | Prepare stock and campaign calendars ahead of peak demand; test low-season offers |
+| Mã đơn, thời gian | Định danh giao dịch, phân tích mùa vụ |
+| Mã khách, phân khúc | Phân tích hành vi và giá trị khách hàng |
+| Nhóm hàng, SKU | Hiệu suất danh mục và mặt hàng |
+| Số lượng, đơn giá, giá nhập | Doanh thu, giá vốn và lợi nhuận |
+| RFM, CLV | Tần suất, mức chi tiêu và giá trị vòng đời |
 
-## 05 — My contribution: seasonal analysis
-I participated in preparing the team's input data and was responsible for researching, analyzing and visualizing seasonality. My work connected historical demand patterns with actionable marketing and operational decisions.
+| KPI | Cách diễn giải |
+|---|---|
+| Revenue | Tổng doanh thu |
+| Gross profit | Doanh thu trừ giá vốn |
+| Profit margin | Lợi nhuận / doanh thu |
+| AOV | Doanh thu / số đơn |
+| YoY, MoM | Tăng trưởng so với cùng kỳ, tháng trước |
+| Sales velocity | Tốc độ bán theo thời gian |
 
-### A. Long-term seasonality
-**Question:** How should Pawsy prepare stock and promotions across months, seasons and years?
+## 4. Quy trình phân tích
+1. Xác định câu hỏi kinh doanh và KPI cần theo dõi.
+2. Chuẩn bị bảng Fact Sales và dữ liệu khách hàng, sản phẩm; kiểm tra định dạng và tính nhất quán.
+3. Đối soát chỉ số bằng Python, thống kê mô tả và phân nhóm dữ liệu.
+4. Xây dựng dashboard Tableau theo thời gian, sản phẩm và khách hàng; kiểm tra bộ lọc và LOD.
+5. Diễn giải kết quả và đề xuất cải thiện vận hành, marketing, tồn kho.
 
-[![Original Tableau long-term dashboard](https://htram256.github.io/pawsy-seasonal-long.png)](https://htram256.github.io/pawsy-seasonal-long.png)
+## 5. Dashboard và insights
 
-- Compared monthly revenue patterns across 2022–2024 and identified recurring peaks and troughs.
-- Examined seasonal revenue by customer segment and monthly revenue by product category.
-- Compared category performance across years to distinguish core demand from smaller discretionary categories.
-- Found strong year-end and pre-Tet demand, with lower sales around April–May; discretionary products show pronounced Q4 growth.
-- Recommended pre-peak replenishment of essentials, seasonal bundles for accessories and low-season retention experiments.
+### 5.1. Tổng quan hiệu quả kinh doanh (nhóm)
+![Dashboard tổng quan](https://htram256.github.io/pawsy-overview.png)
 
-### B. Short-term seasonality
-**Question:** When should Pawsy schedule staff, prepare stock and test time-based promotions?
+**Câu hỏi:** Tình hình kinh doanh đang tăng trưởng hay suy giảm?
 
-[![Original Tableau short-term dashboard](https://htram256.github.io/pawsy-seasonal-short.png)](https://htram256.github.io/pawsy-seasonal-short.png)
+- **Phân tích:** Theo dõi doanh thu, lợi nhuận theo tháng, đóng góp nhóm hàng và phân khúc, top khách hàng, số đơn và số khách.
+- **Insight:** Doanh thu và lợi nhuận giảm khoảng 30% YoY trong báo cáo; số đơn gần bằng số khách ở nhiều tháng, gợi ý cơ hội cải thiện tần suất mua.
+- **Hành động:** Theo dõi YoY theo danh mục và phân khúc, thử nghiệm chương trình khuyến khích mua lại thay vì chỉ tăng lượng khách mới.
 
-- Built weekday-by-hour order-density heatmaps, four-shift comparisons, weekday/weekend hourly trends, product mix and segment-by-shift visualizations.
-- Compared order volume, revenue and AOV to distinguish traffic-driven sales from basket-size changes.
-- Identified evenings (19:00–22:00) and weekends as peak periods; evening-shift revenue was nearly twice morning-shift revenue.
-- Recommended allocating more staff and checkout capacity to peak hours, preparing essential inventory, and testing evening flash sales and bundles. Use weekday mornings for back-office work or controlled off-peak promotions.
+### 5.2. Hiệu suất nhóm hàng (nhóm)
+![Dashboard nhóm hàng](https://htram256.github.io/pawsy-category.png)
 
-## 06 — Deliverables and limitations
-- Original Tableau dashboard screenshots for my seasonal analysis (above; click to enlarge).
-- Full team business analysis summarized from the academic report, including overview, products, customers and seasonality.
-- Recommendations are proposals, not measured post-implementation results. The analysis is descriptive; observed patterns do not establish causal effects.
-- Raw transaction data and original workbook are not currently published here.
+**Câu hỏi:** Danh mục nào tạo doanh thu và danh mục nào tạo lợi nhuận?
 
-**Course:** Data Visualization | **Team attribution:** Product and customer work was completed by teammates; my individual work is explicitly identified above.
+- **Phân tích:** So sánh tỷ trọng doanh thu, lợi nhuận, xác suất bán, tăng trưởng và thời điểm bán tốt.
+- **Insight:** Thức ăn và cát vệ sinh đóng góp khoảng 68% doanh thu nhưng chỉ khoảng 31% lợi nhuận. Nhóm non-food đóng góp khoảng 20% doanh thu và 40% lợi nhuận.
+- **Hành động:** Duy trì đủ hàng thiết yếu để kéo lưu lượng, kết hợp phụ kiện biên lợi nhuận cao theo combo; đo biên lợi nhuận và tỷ lệ bán kèm.
 
-[← Back to my portfolio](https://htram256.github.io/)
+### 5.3. Hiệu suất SKU (nhóm)
+![Dashboard SKU](https://htram256.github.io/pawsy-sku.png)
+
+**Câu hỏi:** SKU nào đáng ưu tiên trong danh mục và tồn kho?
+
+- **Phân tích:** Xếp hạng doanh thu, lợi nhuận, biên lợi nhuận, tốc độ bán, phân khúc giá và mức độ yêu thích.
+- **Insight:** Hạt, cát và pate tạo sản lượng lớn; phụ kiện và đồ chơi có tiềm năng gia tăng lợi nhuận.
+- **Hành động:** Sắp xếp danh mục theo tốc độ bán và biên lợi nhuận, kiểm tra hàng chậm luân chuyển trước khi bổ sung tồn kho.
+
+### 5.4. Phân tích khách hàng và vòng đời (nhóm)
+![Dashboard khách hàng](https://htram256.github.io/pawsy-customer.png)
+![Dashboard RFM](https://htram256.github.io/pawsy-rfm.png)
+
+**Câu hỏi:** Khách hàng nào tạo giá trị nhiều nhất và cần chăm sóc ra sao?
+
+- **Phân tích:** So sánh phân khúc, hành vi, chu kỳ mua và RFM (Recency, Frequency, Monetary); sử dụng BG/NBD và Gamma-Gamma hỗ trợ ước tính CLV.
+- **Insight:** A3 và B3 là hai phân khúc quan trọng; A3 đóng góp khoảng 87 tỷ đồng doanh thu theo báo cáo. Khách hàng mua thường xuyên có tiềm năng duy trì giá trị dài hạn.
+- **Hành động:** Ưu tiên chăm sóc khách giá trị cao, nhắc mua định kỳ và tái kích hoạt khách ngừng mua; theo dõi tỷ lệ mua lại và CLV.
+
+### 5.5. Mùa vụ dài hạn (phần tôi phụ trách)
+![Dashboard mùa vụ dài hạn](https://htram256.github.io/pawsy-seasonal-long.png)
+
+**Câu hỏi:** Nên chuẩn bị hàng hóa và lịch marketing vào những tháng nào?
+
+- **Phương pháp:** So sánh xu hướng doanh thu theo tháng giữa 2022–2024, doanh thu theo mùa và phân khúc khách, nhóm hàng theo từng tháng, hiệu suất nhóm hàng qua các năm.
+- **Insight:** Tháng 12 và tháng 1 đóng góp gần 40% doanh số năm theo báo cáo. Tháng 4–5 là giai đoạn thấp hơn; đồ chơi, phụ kiện và thời trang tăng mạnh trong Q4.
+- **Ý nghĩa kinh doanh:** Nhu cầu không phân bổ đều theo thời gian; chuẩn bị tồn kho giống nhau giữa các tháng có thể gây thiếu hàng mùa cao điểm hoặc tồn dư mùa thấp điểm.
+- **Hành động:** Chuẩn bị hàng thiết yếu trước cuối năm, thử nghiệm combo lễ/Tết cho nhóm non-food; thiết kế chương trình giữ chân khách trong tháng thấp điểm. Theo dõi fill rate, tốc độ bán và doanh thu YoY.
+
+### 5.6. Mùa vụ ngắn hạn (phần tôi phụ trách)
+![Dashboard mùa vụ ngắn hạn](https://htram256.github.io/pawsy-seasonal-short.png)
+
+**Câu hỏi:** Khung giờ nào nên tăng năng lực phục vụ và triển khai ưu đãi?
+
+- **Phương pháp:** Xây dựng heatmap số đơn theo thứ và giờ; so sánh bốn ca sáng/trưa/chiều/tối, xu hướng 24 giờ ngày thường và cuối tuần, cơ cấu sản phẩm và khách hàng theo ca.
+- **Insight:** Ca tối 19–22h có doanh thu trung bình gần gấp đôi ca sáng 8–11h. Cuối tuần có nhu cầu cao; AOV tương đối ổn định, gợi ý số đơn là yếu tố đáng chú ý khi giải thích chênh lệch doanh thu.
+- **Ý nghĩa kinh doanh:** Có thể phân bổ nhân sự và tồn kho theo mật độ giao dịch thay vì chia đều nguồn lực.
+- **Hành động:** Tăng năng lực phục vụ buổi tối và cuối tuần, chuyển công việc hậu cần sang giờ thấp điểm, thử nghiệm flash sale có đối chứng. Theo dõi số đơn/ca, AOV và thời gian chờ.
+
+## 6. Đề xuất chiến lược
+| Phát hiện | Hành động | KPI đánh giá |
+|---|---|---|
+| Thiết yếu doanh thu cao, lợi nhuận thấp | Bán kèm sản phẩm biên cao | Margin, attach rate |
+| Khách A3/B3 có giá trị lớn | Chăm sóc và nhắc mua định kỳ | Repeat rate, CLV |
+| Nhu cầu cao cuối năm | Chuẩn bị tồn kho và lịch khuyến mãi trước mùa | Fill rate, YoY |
+| Buổi tối/cuối tuần đông khách | Điều phối nhân sự và năng lực phục vụ | Số đơn/ca, thời gian chờ |
+| Mùa thấp điểm | Thử nghiệm ưu đãi có đối chứng | Doanh thu, lợi nhuận |
+
+## 7. Đóng góp và bài học
+- Tham gia chuẩn bị dữ liệu chung; trực tiếp xây dựng và diễn giải hai dashboard mùa vụ.
+- Phát triển kỹ năng xác định KPI, phân tích chuỗi thời gian, trực quan hóa bằng Tableau và chuyển phát hiện dữ liệu thành đề xuất quản trị.
+- Học cách kết nối nhu cầu khách hàng, kế hoạch tồn kho, marketing và điều phối vận hành.
+
+**Lưu ý:** Đây là dự án học thuật nhóm; dashboard tổng quan, sản phẩm và khách hàng là kết quả chung. Các đề xuất chưa được triển khai đo lường thực tế. Dữ liệu và workbook gốc chưa công bố tại repository.
+
+[← Portfolio](https://htram256.github.io/)
