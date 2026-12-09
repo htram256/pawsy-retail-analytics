@@ -10,7 +10,7 @@
 - [1. Bối cảnh dự án](#1-bối-cảnh-dự-án)
 - [2. Mục tiêu kinh doanh](#2-mục-tiêu-kinh-doanh)
 - [3. Dữ liệu và KPI](#3-dữ-liệu-và-kpi)
-- [4. Quy trình phân tích](#4-quy-trình-phân-tích)
+- [4. Công cụ và phương pháp](#4-công-cụ-và-phương-pháp)
 - [5. Dashboard và insights](#5-dashboard-và-insights)
 - [6. Đề xuất chiến lược](#6-đề-xuất-chiến-lược)
 - [7. Đóng góp và bài học](#7-đóng-góp-và-bài-học)
@@ -53,46 +53,11 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 | YoY, MoM | Tăng trưởng so với cùng kỳ, tháng trước |
 | Sales velocity | Tốc độ bán theo thời gian |
 
-## 4. Quy trình phân tích
+## 4. Công cụ và phương pháp
 
-```mermaid
-flowchart TD
- A[Fact Sales] --> B[Python]
- B --> C[Tableau]
- B --> D[RFM]
- B --> E[CLV]
- D --> C
- E --> C
- C --> F[Overview]
- C --> G[Products]
- C --> H[Customers]
- C --> I[Seasonality]
- classDef source fill:#fff3dc,stroke:#c68a27,color:#503600;
- classDef process fill:#dbeafe,stroke:#4378ac,color:#17345b;
- classDef model fill:#ede9fe,stroke:#8b5cf6,color:#42266b;
- classDef output fill:#dcfce7,stroke:#45996b,color:#17472b;
- class A source;
- class B,C process;
- class D,E model;
- class F,G,H,I output;
-```
-
-### 🧰 Công nghệ và phương pháp
-
-| Thành phần | Công việc thực hiện trong dự án nhóm |
-|---|---|
-| Python | Thống kê mô tả, groupby, đối soát KPI và kết quả biểu đồ |
-| Tableau | Storytelling, bộ lọc tương tác, LOD, 7 dashboard |
-| RFM | Phân khúc khách hàng theo Recency, Frequency, Monetary |
-| BG/NBD và Gamma-Gamma | Ước tính hành vi mua lại và CLV trong 30 ngày |
-
-### 🔄 Các bước thực hiện
-
-1. Xác định câu hỏi kinh doanh và KPI cần theo dõi.
-2. Chuẩn bị bảng Fact Sales và dữ liệu khách hàng, sản phẩm; kiểm tra định dạng và tính nhất quán.
-3. Đối soát chỉ số bằng Python, thống kê mô tả và phân nhóm dữ liệu.
-4. Xây dựng dashboard Tableau theo thời gian, sản phẩm và khách hàng; kiểm tra bộ lọc và LOD.
-5. Diễn giải kết quả và đề xuất cải thiện vận hành, marketing, tồn kho.
+- **Python:** Chuẩn bị dữ liệu, thống kê và đối soát KPI.
+- **Tableau:** Xây dựng dashboard tương tác và trực quan hóa dữ liệu.
+- **RFM, BG/NBD và Gamma-Gamma:** Phân khúc khách hàng và ước tính giá trị vòng đời (CLV).
 
 ## 5. Dashboard và insights
 
