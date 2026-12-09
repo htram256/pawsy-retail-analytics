@@ -1,6 +1,6 @@
 # 📊 Pawsy Pet Shop — Phân tích hiệu quả kinh doanh và mùa vụ
 
-![Tableau](https://img.shields.io/badge/Tableau-Business_Intelligence-2563EB) ![Python](https://img.shields.io/badge/Python-Data_Analysis-2563EB)
+![Tableau](https://img.shields.io/badge/Tableau-Business_Intelligence-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Python](https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white) ![RFM](https://img.shields.io/badge/RFM-Customer_Analytics-8B5CF6?style=for-the-badge) ![CLV](https://img.shields.io/badge/CLV-Predictive_Analytics-059669?style=for-the-badge)
 
 **Học phần:** Trực quan hóa dữ liệu | 12/2025 | Nhóm 3 thành viên
 
@@ -14,6 +14,7 @@
 - [5. Dashboard và insights](#5-dashboard-và-insights)
 - [6. Đề xuất chiến lược](#6-đề-xuất-chiến-lược)
 - [7. Đóng góp và bài học](#7-đóng-góp-và-bài-học)
+- [8. Phạm vi kết quả](#8-phạm-vi-kết-quả)
 
 ## 1. Bối cảnh dự án
 Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghiên cứu trong dự án học thuật. Nhóm xây dựng hệ thống BI nhằm tìm hiểu sự suy giảm doanh thu và lợi nhuận, cơ cấu sản phẩm, khả năng giữ chân khách hàng và biến động nhu cầu theo thời gian.
@@ -33,6 +34,8 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 | Nhóm hàng | 10 |
 | SKU | 58 |
 
+> Số đơn lấy theo phần phạm vi dữ liệu của dự án (báo cáo có một vị trí ghi lệch 1.000 đơn).
+
 | Trường dữ liệu | Ý nghĩa |
 |---|---|
 | Mã đơn, thời gian | Định danh giao dịch, phân tích mùa vụ |
@@ -51,6 +54,40 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 | Sales velocity | Tốc độ bán theo thời gian |
 
 ## 4. Quy trình phân tích
+
+```mermaid
+flowchart TD
+ A[Fact Sales] --> B[Python]
+ B --> C[Tableau]
+ B --> D[RFM]
+ B --> E[CLV]
+ D --> C
+ E --> C
+ C --> F[Overview]
+ C --> G[Products]
+ C --> H[Customers]
+ C --> I[Seasonality]
+ classDef source fill:#fff3dc,stroke:#c68a27,color:#503600;
+ classDef process fill:#dbeafe,stroke:#4378ac,color:#17345b;
+ classDef model fill:#ede9fe,stroke:#8b5cf6,color:#42266b;
+ classDef output fill:#dcfce7,stroke:#45996b,color:#17472b;
+ class A source;
+ class B,C process;
+ class D,E model;
+ class F,G,H,I output;
+```
+
+### 🧰 Công nghệ và phương pháp
+
+| Thành phần | Công việc thực hiện trong dự án nhóm |
+|---|---|
+| Python | Thống kê mô tả, groupby, đối soát KPI và kết quả biểu đồ |
+| Tableau | Storytelling, bộ lọc tương tác, LOD, 7 dashboard |
+| RFM | Phân khúc khách hàng theo Recency, Frequency, Monetary |
+| BG/NBD và Gamma-Gamma | Ước tính hành vi mua lại và CLV trong 30 ngày |
+
+### 🔄 Các bước thực hiện
+
 1. Xác định câu hỏi kinh doanh và KPI cần theo dõi.
 2. Chuẩn bị bảng Fact Sales và dữ liệu khách hàng, sản phẩm; kiểm tra định dạng và tính nhất quán.
 3. Đối soát chỉ số bằng Python, thống kê mô tả và phân nhóm dữ liệu.
@@ -58,6 +95,14 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 5. Diễn giải kết quả và đề xuất cải thiện vận hành, marketing, tồn kho.
 
 ## 5. Dashboard và insights
+
+| Nhóm phân tích | Số dashboard |
+|---|---:|
+| Tổng quan kinh doanh | 1 |
+| Nhóm hàng và SKU | 2 |
+| Khách hàng và RFM/CLV | 2 |
+| Mùa vụ dài hạn và ngắn hạn | 2 |
+| **Tổng cộng** | **7** |
 
 ### 5.1. Tổng quan hiệu quả kinh doanh (nhóm)
 ![Dashboard tổng quan](https://htram256.github.io/pawsy-overview.png)
@@ -103,6 +148,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 
 - **Phương pháp:** So sánh xu hướng doanh thu theo tháng giữa 2022–2024, doanh thu theo mùa và phân khúc khách, nhóm hàng theo từng tháng, hiệu suất nhóm hàng qua các năm.
 - **Insight:** Tháng 12 và tháng 1 đóng góp gần 40% doanh số năm theo báo cáo. Tháng 4–5 là giai đoạn thấp hơn; đồ chơi, phụ kiện và thời trang tăng mạnh trong Q4.
+- **Biểu đồ đã xây dựng:** Xu hướng doanh thu theo tháng, heatmap mùa × phân khúc khách hàng, stacked area theo nhóm hàng và biểu đồ cột so sánh năm.
 - **Ý nghĩa kinh doanh:** Nhu cầu không phân bổ đều theo thời gian; chuẩn bị tồn kho giống nhau giữa các tháng có thể gây thiếu hàng mùa cao điểm hoặc tồn dư mùa thấp điểm.
 - **Hành động:** Chuẩn bị hàng thiết yếu trước cuối năm, thử nghiệm combo lễ/Tết cho nhóm non-food; thiết kế chương trình giữ chân khách trong tháng thấp điểm. Theo dõi fill rate, tốc độ bán và doanh thu YoY.
 
@@ -113,6 +159,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 
 - **Phương pháp:** Xây dựng heatmap số đơn theo thứ và giờ; so sánh bốn ca sáng/trưa/chiều/tối, xu hướng 24 giờ ngày thường và cuối tuần, cơ cấu sản phẩm và khách hàng theo ca.
 - **Insight:** Ca tối 19–22h có doanh thu trung bình gần gấp đôi ca sáng 8–11h. Cuối tuần có nhu cầu cao; AOV tương đối ổn định, gợi ý số đơn là yếu tố đáng chú ý khi giải thích chênh lệch doanh thu.
+- **Biểu đồ đã xây dựng:** Heatmap ngày × giờ, biểu đồ kết hợp cột và đường theo 4 ca, xu hướng 24 giờ và phân tích cơ cấu theo ca.
 - **Ý nghĩa kinh doanh:** Có thể phân bổ nhân sự và tồn kho theo mật độ giao dịch thay vì chia đều nguồn lực.
 - **Hành động:** Tăng năng lực phục vụ buổi tối và cuối tuần, chuyển công việc hậu cần sang giờ thấp điểm, thử nghiệm flash sale có đối chứng. Theo dõi số đơn/ca, AOV và thời gian chờ.
 
@@ -130,6 +177,10 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - Phát triển kỹ năng xác định KPI, phân tích chuỗi thời gian, trực quan hóa bằng Tableau và chuyển phát hiện dữ liệu thành đề xuất quản trị.
 - Học cách kết nối nhu cầu khách hàng, kế hoạch tồn kho, marketing và điều phối vận hành.
 
-**Lưu ý:** Đây là dự án học thuật nhóm; dashboard tổng quan, sản phẩm và khách hàng là kết quả chung. Các đề xuất chưa được triển khai đo lường thực tế. Dữ liệu và workbook gốc chưa công bố tại repository.
+## 8. Phạm vi kết quả
+
+- Đây là dự án học thuật nhóm; dashboard tổng quan, sản phẩm và khách hàng là kết quả chung.
+- Các đề xuất vận hành là khuyến nghị từ phân tích, chưa được triển khai và đo lường thực tế.
+- Repository hiện lưu phần mô tả và ảnh dashboard; dữ liệu và workbook gốc chưa công bố.
 
 [← Portfolio](https://htram256.github.io/)
