@@ -59,9 +59,9 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 
 - **Python:** Chuẩn bị dữ liệu, thống kê và đối soát KPI.
 - **Tableau:** Xây dựng dashboard tương tác và trực quan hóa dữ liệu.
-- **RFM, BG/NBD và Gamma-Gamma:** Phân khúc khách hàng và ước tính giá trị vòng đời (CLV).
+- **RFM, BG/NBD và Gamma-Gamma:** Phân khúc khách hàng và ước tính giá trị vòng đời (CLV).## 5. Dashboard và insights
 
-## 5. Dashboard và insights
+🔗 **[Xem dashboard tương tác trên Tableau Public](https://public.tableau.com/shared/QYQ6SGRPG?:display_count=n&:origin=viz_share_link)**
 
 ### 💡 Key Insights
 
