@@ -1,4 +1,4 @@
-# 📊 Pawsy Pet Shop — Phân tích hiệu quả kinh doanh và mùa vụ
+# 📊 Pawsy Pet Shop — Phân tích kết quả kinh doanh
 
 ![Tableau](https://img.shields.io/badge/Tableau-Business_Intelligence-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Python](https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white) ![RFM](https://img.shields.io/badge/RFM-Customer_Analytics-8B5CF6?style=for-the-badge) ![CLV](https://img.shields.io/badge/CLV-Predictive_Analytics-059669?style=for-the-badge)
 
