@@ -14,7 +14,8 @@ Dự án phân tích dữ liệu giao dịch bán lẻ nhằm đánh giá hiệu
 - [3. Dữ liệu và KPI](#3-dữ-liệu-và-kpi)
 - [4. Công cụ và phương pháp](#4-công-cụ-và-phương-pháp)
 - [5. Dashboard và insights](#5-dashboard-và-insights)
-- [6. Đề xuất chiến lược](#6-đề-xuất-chiến-lược)- [7. Đóng góp và kỹ năng](#7-đóng-góp-và-kỹ-năng)
+- [6. Đề xuất chiến lược](#6-đề-xuất-chiến-lược)
+- [7. Đóng góp và kỹ năng](#7-đóng-góp-và-kỹ-năng)
 - [8. Kết luận](#8-kết-luận)
 
 ## 1. Bối cảnh dự án
@@ -27,6 +28,10 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - Tháng, ngày và giờ nào cần tăng tồn kho, nhân sự và hoạt động marketing?
 
 ## 3. Dữ liệu và KPI
+
+📁 [Dữ liệu dự án](data/) · 🐍 [Notebook phân tích](pawsy_analysis.ipynb) · 📷 [Ảnh dashboard](screenshots/)
+
+File đầu vào công khai gồm 82.137 dòng giao dịch đã ẩn định danh và các sheet tham số; không phải toàn bộ CSV gốc dùng để tạo kết quả trong báo cáo.
 | Phạm vi | Giá trị theo báo cáo |
 |---|---:|
 | Thời gian | 01/2022–12/2024 |
@@ -58,7 +63,9 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 
 - **Python:** Chuẩn bị dữ liệu, thống kê và đối soát KPI.
 - **Tableau:** Xây dựng dashboard tương tác và trực quan hóa dữ liệu.
-- **RFM, BG/NBD và Gamma-Gamma:** Phân khúc khách hàng và ước tính giá trị vòng đời (CLV).## 5. Dashboard và insights
+- **RFM, BG/NBD và Gamma-Gamma:** Phân khúc khách hàng và ước tính giá trị vòng đời (CLV).
+
+## 5. Dashboard và insights
 
 🔗 **[Xem dashboard tương tác trên Tableau Public](https://public.tableau.com/shared/QYQ6SGRPG?:display_count=n&:origin=viz_share_link)**
 
@@ -79,7 +86,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 | **Tổng cộng** | **7** |
 
 ### 5.1. Tổng quan hiệu quả kinh doanh
-![Dashboard tổng quan](https://htram256.github.io/pawsy-overview.png)
+![Dashboard tổng quan](screenshots/01-overview.png)
 
 **Câu hỏi:** Tình hình kinh doanh đang tăng trưởng hay suy giảm?
 
@@ -88,7 +95,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Hành động:** Theo dõi YoY theo danh mục và phân khúc, thử nghiệm chương trình khuyến khích mua lại thay vì chỉ tăng lượng khách mới.
 
 ### 5.2. Hiệu suất nhóm hàng
-![Dashboard nhóm hàng](https://htram256.github.io/pawsy-category.png)
+![Dashboard nhóm hàng](screenshots/02-product-category.png)
 
 **Câu hỏi:** Danh mục nào tạo doanh thu và danh mục nào tạo lợi nhuận?
 
@@ -97,7 +104,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Hành động:** Duy trì đủ hàng thiết yếu để kéo lưu lượng, kết hợp phụ kiện biên lợi nhuận cao theo combo; đo biên lợi nhuận và tỷ lệ bán kèm.
 
 ### 5.3. Hiệu suất SKU
-![Dashboard SKU](https://htram256.github.io/pawsy-sku.png)
+![Dashboard SKU](screenshots/03-product-sku.png)
 
 **Câu hỏi:** SKU nào đáng ưu tiên trong danh mục và tồn kho?
 
@@ -106,8 +113,8 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Hành động:** Sắp xếp danh mục theo tốc độ bán và biên lợi nhuận, kiểm tra hàng chậm luân chuyển trước khi bổ sung tồn kho.
 
 ### 5.4. Phân tích khách hàng và vòng đời
-![Dashboard khách hàng](https://htram256.github.io/pawsy-customer.png)
-![Dashboard RFM](https://htram256.github.io/pawsy-rfm.png)
+![Dashboard khách hàng](screenshots/04-financial-health.png)
+![Dashboard RFM](screenshots/05-customer-growth.png)
 
 **Câu hỏi:** Khách hàng nào tạo giá trị nhiều nhất và cần chăm sóc ra sao?
 
@@ -116,7 +123,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Hành động:** Ưu tiên chăm sóc khách giá trị cao, nhắc mua định kỳ và tái kích hoạt khách ngừng mua; theo dõi tỷ lệ mua lại và CLV.
 
 ### 5.5. Mùa vụ dài hạn
-![Dashboard mùa vụ dài hạn](https://htram256.github.io/pawsy-seasonal-long.png)
+![Dashboard mùa vụ dài hạn](screenshots/06-long-term-demand.png)
 
 **Câu hỏi:** Nên chuẩn bị hàng hóa và lịch marketing vào những tháng nào?
 
@@ -127,7 +134,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Hành động:** Chuẩn bị hàng thiết yếu trước cuối năm, thử nghiệm combo lễ/Tết cho nhóm non-food; thiết kế chương trình giữ chân khách trong tháng thấp điểm. Theo dõi fill rate, tốc độ bán và doanh thu YoY.
 
 ### 5.6. Mùa vụ ngắn hạn
-![Dashboard mùa vụ ngắn hạn](https://htram256.github.io/pawsy-seasonal-short.png)
+![Dashboard mùa vụ ngắn hạn](screenshots/07-short-term-demand.png)
 
 **Câu hỏi:** Khung giờ nào nên tăng năng lực phục vụ và triển khai ưu đãi?
 
