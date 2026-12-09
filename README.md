@@ -14,9 +14,8 @@ Dự án phân tích dữ liệu giao dịch bán lẻ nhằm đánh giá hiệu
 - [3. Dữ liệu và KPI](#3-dữ-liệu-và-kpi)
 - [4. Công cụ và phương pháp](#4-công-cụ-và-phương-pháp)
 - [5. Dashboard và insights](#5-dashboard-và-insights)
-- [6. Đề xuất chiến lược](#6-đề-xuất-chiến-lược)
-- [7. Đóng góp và kỹ năng](#7-đóng-góp-và-kỹ-năng)- [8. Phạm vi kết quả](#8-phạm-vi-kết-quả)
-- [9. Kết luận](#9-kết-luận)
+- [6. Đề xuất chiến lược](#6-đề-xuất-chiến-lược)- [7. Đóng góp và kỹ năng](#7-đóng-góp-và-kỹ-năng)
+- [8. Kết luận](#8-kết-luận)
 
 ## 1. Bối cảnh dự án
 Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghiên cứu trong dự án học thuật. Nhóm xây dựng hệ thống BI nhằm tìm hiểu sự suy giảm doanh thu và lợi nhuận, cơ cấu sản phẩm, khả năng giữ chân khách hàng và biến động nhu cầu theo thời gian.
@@ -152,15 +151,6 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - Phát triển kỹ năng xác định KPI, phân tích chuỗi thời gian, trực quan hóa bằng Tableau và chuyển phát hiện dữ liệu thành đề xuất quản trị.
 - Học cách kết nối nhu cầu khách hàng, kế hoạch tồn kho, marketing và điều phối vận hành.
 
-## 8. Phạm vi kết quả
-
-- Dự án học thuật về phân tích dữ liệu bán lẻ; phạm vi đóng góp được nêu tại mục 7.
-- Các đề xuất vận hành là khuyến nghị từ phân tích, chưa được triển khai và đo lường thực tế.
-- Repository hiện lưu phần mô tả và ảnh dashboard; dữ liệu và workbook gốc chưa công bố.
-
-
-
-
-## 9. Kết luận
+## 8. Kết luận
 
 Phân tích kết quả kinh doanh Pawsy cho thấy tăng trưởng bền vững không chỉ phụ thuộc vào doanh thu mà còn vào cơ cấu lợi nhuận, giá trị khách hàng và khả năng đáp ứng nhu cầu theo thời gian. Các dashboard Tableau giúp chuyển hóa dữ liệu giao dịch thành những thông tin hữu ích, hỗ trợ định hướng tối ưu danh mục sản phẩm, chăm sóc khách hàng và phân bổ nguồn lực kinh doanh.
