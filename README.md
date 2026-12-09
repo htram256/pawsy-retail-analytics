@@ -2,9 +2,11 @@
 
 ![Tableau](https://img.shields.io/badge/Tableau-Business_Intelligence-E97627?style=for-the-badge&logo=tableau&logoColor=white) ![Python](https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=for-the-badge&logo=python&logoColor=white) ![RFM](https://img.shields.io/badge/RFM-Customer_Analytics-8B5CF6?style=for-the-badge) ![CLV](https://img.shields.io/badge/CLV-Predictive_Analytics-059669?style=for-the-badge)
 
-**Học phần:** Trực quan hóa dữ liệu | 12/2025 | Nhóm 3 thành viên
+**Học phần:** Trực quan hóa dữ liệu | 12/2025
 
-**Vai trò cá nhân:** Tham gia chuẩn bị dữ liệu đầu vào; phụ trách phân tích và trực quan hóa mùa vụ dài hạn, ngắn hạn.
+**Lĩnh vực:** Retail Analytics | Business Intelligence | Customer Analytics
+
+Dự án phân tích dữ liệu giao dịch bán lẻ nhằm đánh giá hiệu quả kinh doanh, danh mục sản phẩm, hành vi khách hàng và nhu cầu theo thời gian.
 
 ## Mục lục
 - [1. Bối cảnh dự án](#1-bối-cảnh-dự-án)
@@ -13,7 +15,7 @@
 - [4. Công cụ và phương pháp](#4-công-cụ-và-phương-pháp)
 - [5. Dashboard và insights](#5-dashboard-và-insights)
 - [6. Đề xuất chiến lược](#6-đề-xuất-chiến-lược)
-- [7. Đóng góp và bài học](#7-đóng-góp-và-bài-học)
+- [7. Đóng góp và kỹ năng](#7-đóng-góp-và-kỹ-năng)
 - [8. Phạm vi kết quả](#8-phạm-vi-kết-quả)
 
 ## 1. Bối cảnh dự án
@@ -61,6 +63,14 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 
 ## 5. Dashboard và insights
 
+### 💡 Key Insights
+
+- Doanh thu và lợi nhuận giảm khoảng 30% YoY trong năm 2024.
+- Hàng thiết yếu tạo khoảng 68% doanh thu; non-food đóng góp khoảng 40% lợi nhuận.
+- A3 và B3 là hai phân khúc khách hàng trọng điểm.
+- Nhu cầu đạt đỉnh cuối năm và đầu năm; ca tối có doanh thu trung bình gần gấp đôi ca sáng.
+
+
 | Nhóm phân tích | Số dashboard |
 |---|---:|
 | Tổng quan kinh doanh | 1 |
@@ -69,7 +79,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 | Mùa vụ dài hạn và ngắn hạn | 2 |
 | **Tổng cộng** | **7** |
 
-### 5.1. Tổng quan hiệu quả kinh doanh (nhóm)
+### 5.1. Tổng quan hiệu quả kinh doanh
 ![Dashboard tổng quan](https://htram256.github.io/pawsy-overview.png)
 
 **Câu hỏi:** Tình hình kinh doanh đang tăng trưởng hay suy giảm?
@@ -78,7 +88,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Insight:** Doanh thu và lợi nhuận giảm khoảng 30% YoY trong báo cáo; số đơn gần bằng số khách ở nhiều tháng, gợi ý cơ hội cải thiện tần suất mua.
 - **Hành động:** Theo dõi YoY theo danh mục và phân khúc, thử nghiệm chương trình khuyến khích mua lại thay vì chỉ tăng lượng khách mới.
 
-### 5.2. Hiệu suất nhóm hàng (nhóm)
+### 5.2. Hiệu suất nhóm hàng
 ![Dashboard nhóm hàng](https://htram256.github.io/pawsy-category.png)
 
 **Câu hỏi:** Danh mục nào tạo doanh thu và danh mục nào tạo lợi nhuận?
@@ -87,7 +97,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Insight:** Thức ăn và cát vệ sinh đóng góp khoảng 68% doanh thu nhưng chỉ khoảng 31% lợi nhuận. Nhóm non-food đóng góp khoảng 20% doanh thu và 40% lợi nhuận.
 - **Hành động:** Duy trì đủ hàng thiết yếu để kéo lưu lượng, kết hợp phụ kiện biên lợi nhuận cao theo combo; đo biên lợi nhuận và tỷ lệ bán kèm.
 
-### 5.3. Hiệu suất SKU (nhóm)
+### 5.3. Hiệu suất SKU
 ![Dashboard SKU](https://htram256.github.io/pawsy-sku.png)
 
 **Câu hỏi:** SKU nào đáng ưu tiên trong danh mục và tồn kho?
@@ -96,7 +106,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Insight:** Hạt, cát và pate tạo sản lượng lớn; phụ kiện và đồ chơi có tiềm năng gia tăng lợi nhuận.
 - **Hành động:** Sắp xếp danh mục theo tốc độ bán và biên lợi nhuận, kiểm tra hàng chậm luân chuyển trước khi bổ sung tồn kho.
 
-### 5.4. Phân tích khách hàng và vòng đời (nhóm)
+### 5.4. Phân tích khách hàng và vòng đời
 ![Dashboard khách hàng](https://htram256.github.io/pawsy-customer.png)
 ![Dashboard RFM](https://htram256.github.io/pawsy-rfm.png)
 
@@ -106,7 +116,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Insight:** A3 và B3 là hai phân khúc quan trọng; A3 đóng góp khoảng 87 tỷ đồng doanh thu theo báo cáo. Khách hàng mua thường xuyên có tiềm năng duy trì giá trị dài hạn.
 - **Hành động:** Ưu tiên chăm sóc khách giá trị cao, nhắc mua định kỳ và tái kích hoạt khách ngừng mua; theo dõi tỷ lệ mua lại và CLV.
 
-### 5.5. Mùa vụ dài hạn (phần tôi phụ trách)
+### 5.5. Mùa vụ dài hạn
 ![Dashboard mùa vụ dài hạn](https://htram256.github.io/pawsy-seasonal-long.png)
 
 **Câu hỏi:** Nên chuẩn bị hàng hóa và lịch marketing vào những tháng nào?
@@ -117,7 +127,7 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 - **Ý nghĩa kinh doanh:** Nhu cầu không phân bổ đều theo thời gian; chuẩn bị tồn kho giống nhau giữa các tháng có thể gây thiếu hàng mùa cao điểm hoặc tồn dư mùa thấp điểm.
 - **Hành động:** Chuẩn bị hàng thiết yếu trước cuối năm, thử nghiệm combo lễ/Tết cho nhóm non-food; thiết kế chương trình giữ chân khách trong tháng thấp điểm. Theo dõi fill rate, tốc độ bán và doanh thu YoY.
 
-### 5.6. Mùa vụ ngắn hạn (phần tôi phụ trách)
+### 5.6. Mùa vụ ngắn hạn
 ![Dashboard mùa vụ ngắn hạn](https://htram256.github.io/pawsy-seasonal-short.png)
 
 **Câu hỏi:** Khung giờ nào nên tăng năng lực phục vụ và triển khai ưu đãi?
@@ -137,15 +147,15 @@ Pawsy là mô hình bán lẻ sản phẩm dành cho chó và mèo được nghi
 | Buổi tối/cuối tuần đông khách | Điều phối nhân sự và năng lực phục vụ | Số đơn/ca, thời gian chờ |
 | Mùa thấp điểm | Thử nghiệm ưu đãi có đối chứng | Doanh thu, lợi nhuận |
 
-## 7. Đóng góp và bài học
-- Tham gia chuẩn bị dữ liệu chung; trực tiếp xây dựng và diễn giải hai dashboard mùa vụ.
+## 7. Đóng góp và kỹ năng
+- Chuẩn bị dữ liệu đầu vào; xây dựng và diễn giải hai dashboard mùa vụ.
 - Phát triển kỹ năng xác định KPI, phân tích chuỗi thời gian, trực quan hóa bằng Tableau và chuyển phát hiện dữ liệu thành đề xuất quản trị.
 - Học cách kết nối nhu cầu khách hàng, kế hoạch tồn kho, marketing và điều phối vận hành.
 
 ## 8. Phạm vi kết quả
 
-- Đây là dự án học thuật nhóm; dashboard tổng quan, sản phẩm và khách hàng là kết quả chung.
+- Dự án học thuật về phân tích dữ liệu bán lẻ; phạm vi đóng góp được nêu tại mục 7.
 - Các đề xuất vận hành là khuyến nghị từ phân tích, chưa được triển khai và đo lường thực tế.
 - Repository hiện lưu phần mô tả và ảnh dashboard; dữ liệu và workbook gốc chưa công bố.
 
-[← Portfolio](https://htram256.github.io/)
+
